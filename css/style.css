@@ -92,3 +92,60 @@ h2{font-size:clamp(36px,8.5vw,62px);line-height:1.1;font-weight:700;letter-spaci
   .hero-actions{flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* Responsive: Windows/desktop, tablet, Android, iOS — satu kode, menyesuaikan lebar layar */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden}
+.site-header{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+.site-footer{padding-bottom:max(64px,env(safe-area-inset-bottom))}
+.btn,.menu-mobile a,.nav-toggle{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn{min-height:52px}
+.card{min-width:0}
+h1,h2,h3,p{overflow-wrap:break-word}
+
+/* Tablet / laptop kecil */
+@media(min-width:700px) and (max-width:1099px){
+  .section{padding:92px 40px}
+  .hero{padding:104px 40px 92px}
+}
+
+/* Windows / desktop lebar: konten tidak melebar tanpa batas, grid penuh */
+@media(min-width:1100px){
+  body{font-size:19px}
+  .site-header{padding-top:16px;padding-bottom:16px;padding-left:max(40px,calc((100vw - 1180px)/2));padding-right:max(40px,calc((100vw - 1180px)/2))}
+  .section{padding:112px 40px}
+  .section>*{max-width:1180px}
+  .hero{padding:120px 40px 108px}
+  .hero-logo{width:min(600px,60vw)}
+  h1{font-size:clamp(84px,7.5vw,118px)}
+  h2{font-size:clamp(54px,4.6vw,68px)}
+  .cards{gap:22px}
+  .card{padding:40px 36px}
+  .card:hover{transform:translateY(-3px)}
+  .card{transition:transform .18s ease}
+  .steps li{padding:40px 0}
+  .btn:hover{opacity:.92}
+}
+@media(min-width:1600px){
+  .section>*{max-width:1280px}
+  .site-header{padding-left:max(48px,calc((100vw - 1280px)/2));padding-right:max(48px,calc((100vw - 1280px)/2))}
+}
+
+/* HP kecil (Android/iOS sempit) */
+@media(max-width:380px){
+  body{font-size:17px}
+  .brand-text{font-size:18px}
+  .brand-mark{width:40px;height:40px}
+  h1{font-size:46px}
+  h2{font-size:33px}
+  .card{padding:28px 24px}
+  .steps li{flex-direction:column;gap:10px}
+}
+
+/* HP landscape / layar pendek: hero tidak memakan layar penuh */
+@media(max-height:520px) and (orientation:landscape){
+  .hero{padding:48px 24px 44px}
+  .hero-logo{width:min(340px,60vw);margin-bottom:26px}
+  h1{font-size:clamp(40px,8vh,58px)}
+  .section{padding:56px 24px}
+}
