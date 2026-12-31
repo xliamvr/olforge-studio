@@ -34,19 +34,26 @@
   var status = document.getElementById("filter-status");
   var empty = document.getElementById("katalog-kosong");
   if (!buttons.length || !items.length) return;
-  buttons.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      buttons.forEach(function (b) { b.classList.remove("is-active"); });
-      btn.classList.add("is-active");
-      var filter = btn.getAttribute("data-filter");
-      var shown = 0;
-      items.forEach(function (item) {
-        var match = filter === "semua" || item.getAttribute("data-kategori") === filter;
-        item.hidden = !match;
-        if (match) shown += 1;
-      });
-      if (status) status.textContent = "Menampilkan " + shown + " contoh konsep" + (filter === "semua" ? "." : " kategori " + btn.textContent + ".");
-      if (empty) empty.hidden = shown !== 0;
+  function terapkan(btn) {
+    buttons.forEach(function (b) { b.classList.remove("is-active"); });
+    btn.classList.add("is-active");
+    var filter = btn.getAttribute("data-filter");
+    var shown = 0;
+    items.forEach(function (item) {
+      var match = filter === "semua" || item.getAttribute("data-kategori") === filter;
+      item.hidden = !match;
+      if (match) shown += 1;
     });
+    if (status) status.textContent = "Menampilkan " + shown + " contoh konsep" + (filter === "semua" ? "." : " kategori " + btn.textContent + ".");
+    if (empty) empty.hidden = shown !== 0;
+  }
+  buttons.forEach(function (btn) {
+    btn.addEventListener("click", function () { terapkan(btn); });
   });
+  var awal = new URLSearchParams(window.location.search).get("kategori");
+  if (awal) {
+    buttons.forEach(function (b) {
+      if (b.getAttribute("data-filter") === awal) terapkan(b);
+    });
+  }
 })();
