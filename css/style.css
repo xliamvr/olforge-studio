@@ -311,3 +311,10 @@ body{background:#050505}
 .filter-btn{background:linear-gradient(165deg,#232329,#101013);border-color:rgba(227,197,101,.34)}
 .produk-visual{box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 14px 30px rgba(0,0,0,.16)}
 .site-footer{background:radial-gradient(700px 320px at 50% 0%,rgba(201,162,39,.20),transparent 65%),#050505}
+/* Pewarnaan v3.1: panel hero tegas, kartu terang terangkat, penutup berpendar */
+.hero-visual{background:linear-gradient(160deg,rgba(227,197,101,.16),rgba(255,255,255,.04) 55%,rgba(138,109,31,.14));border:1.5px solid rgba(227,197,101,.65)}
+.hero-visual::before{border-color:rgba(227,197,101,.45)}
+.section-light .card{border:1px solid #ddd3ae;box-shadow:0 24px 50px rgba(90,72,20,.18)}
+.hero-stats div{background:linear-gradient(165deg,#2b2b31,#121215)}
+.kategori-strip a{background:linear-gradient(165deg,#2e2e34,#131316)}
+.closing{background:radial-gradient(820px 460px at 50% 18%,rgba(227,197,101,.30),transparent 64%),radial-gradient(620px 380px at 85% 90%,rgba(199,199,207,.16),transparent 62%),linear-gradient(165deg,#16161a,#050505 72%)}
