@@ -149,3 +149,33 @@ h1,h2,h3,p{overflow-wrap:break-word}
   h1{font-size:clamp(40px,8vh,58px)}
   .section{padding:56px 24px}
 }
+
+/* Tema nasional v2: serif imperial monumental, objek silver-emas pusat, metalik */
+h1,h2{font-family:"Cormorant Garamond",serif;font-weight:600;letter-spacing:.005em}
+h1{font-size:clamp(58px,13vw,116px)}
+h2{font-size:clamp(42px,9vw,70px)}
+.gold-serif{background:linear-gradient(105deg,#8a6d1f,#e3c565 35%,#fff3c4 50%,#c9a227 65%,#7a5f18);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-light .gold-serif{background:linear-gradient(105deg,#7a5f18,#c9a227 45%,#8a6d1f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-dark{background:radial-gradient(1100px 520px at 50% -80px,#26262b 0%,#101012 52%,#050505 100%)}
+.hero{background:radial-gradient(900px 560px at 50% 0%,#2a2a30 0%,#111113 55%,#050505 100%)}
+.section{position:relative}
+.section::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(1180px,88vw);height:1px;background:linear-gradient(90deg,transparent,#c9a227,transparent)}
+.section-mark{width:min(230px,52vw);height:auto;margin:0 auto 40px;mix-blend-mode:screen}
+.closing .section-mark{width:min(270px,60vw)}
+.eyebrow{display:flex;align-items:center;gap:16px}
+.eyebrow::after{content:"";height:1px;flex:0 0 72px;background:linear-gradient(90deg,#c9a227,transparent)}
+.closing .eyebrow,.hero .eyebrow{justify-content:center}
+.card{position:relative;border-top:3px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#c7c7cf,#c9a227,#e3c565) border-box;border-radius:20px}
+.card-num{display:block;font-family:"Cormorant Garamond",serif;font-size:58px;font-weight:600;line-height:1;margin-bottom:18px;background:linear-gradient(105deg,#8a6d1f,#e3c565 55%,#7a5f18);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card h3{font-family:"Cormorant Garamond",serif;font-size:32px;font-weight:600}
+.card-dark{background:linear-gradient(160deg,#1a1a1e,#0d0d0f);border:1px solid #33302a;border-top:3px solid #c9a227}
+.steps h3{font-family:"Cormorant Garamond",serif;font-size:31px;font-weight:600}
+.btn-gold{background:linear-gradient(120deg,#f4e3ac,#e3c565 30%,#b8912a 55%,#e9d18a 80%,#8a6d1f);box-shadow:0 10px 30px rgba(201,162,39,.28)}
+.site-nav .nav-cta{background:linear-gradient(120deg,#f4e3ac,#c9a227 60%,#8a6d1f)}
+.price-note{border-left:none;padding-left:0}
+.price-note::before{content:"";display:block;width:84px;height:2px;margin-bottom:16px;background:linear-gradient(90deg,#c9a227,transparent)}
+@media(min-width:1100px){
+  h1{font-size:clamp(92px,8vw,128px)}
+  h2{font-size:clamp(58px,4.8vw,74px)}
+  .section-mark{width:260px}
+}
