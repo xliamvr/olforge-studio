@@ -7,7 +7,7 @@ Website satu halaman OLForge Studio: jasa Excel, katalog, website, template, dan
 - `index.html` — halaman utama
 - `css/style.css` — gaya tampilan (tema hitam putih bergantian, aksen silver-emas)
 - `js/main.js` — menu ponsel dan tahun footer
-- `assets/favicon.svg` — ikon situs
+- `assets/logo/` — lembar sistem logo resmi dari Liam dan potongan variannya (utama, sekunder, OF, submark; hitam-putih dan silver-emas)
 
 ## Aturan
 

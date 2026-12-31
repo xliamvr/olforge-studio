@@ -7,3 +7,10 @@
 - Tanpa backend, database, login, API key, harga, nomor WhatsApp, URL LinkedIn, testimoni, atau klaim hasil.
 - Hosting: Cloudflare Pages gratis, live terverifikasi 2026-12-31 di https://olforge-studio.pages.dev/ (proyek `olforge-studio`, branch `main`, tanpa build command, output root). Domain dibeli belakangan atas persetujuan pemilik.
 - Belum teruji di HP fisik pemilik.
+
+## 2026-12-31 — Logo resmi dari Liam
+
+- Liam mengirim dua lembar sistem logo (hitam-putih dan silver-emas): utama OLForge Studio, sekunder simbol + OLForge, sederhana OF, submark simbol yin yang silver-gold F.
+- Lembar asli disimpan di `assets/logo/lembar-logo-*.webp`; potongan per varian di `assets/logo/logo-*.png` tanpa menggambar ulang.
+- Website memakai logo utama silver-emas di hero dan footer, submark silver-emas di header dan favicon. SVG logo buatan sebelumnya dicabut.
+- ATHENA mengonfirmasi sistem terkunci, tetapi file SVG/PNG transparan dan hex/font resmi belum tercatat di ATHENA; potongan dari lembar Liam adalah sumber resmi saat ini.
