@@ -279,3 +279,5 @@ h2{font-size:clamp(42px,9vw,70px)}
   .hero-actions{justify-content:center}
   .hero-mark{width:min(230px,58vw)}
 }
+.hero-stats strong,.card-num,.step-num{font-variant-numeric:lining-nums}
+h2{line-height:1.14;padding-bottom:.1em}
