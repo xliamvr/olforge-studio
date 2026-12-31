@@ -318,3 +318,25 @@ body{background:#050505}
 .hero-stats div{background:linear-gradient(165deg,#2b2b31,#121215)}
 .kategori-strip a{background:linear-gradient(165deg,#2e2e34,#131316)}
 .closing{background:radial-gradient(820px 460px at 50% 18%,rgba(227,197,101,.30),transparent 64%),radial-gradient(620px 380px at 85% 90%,rgba(199,199,207,.16),transparent 62%),linear-gradient(165deg,#16161a,#050505 72%)}
+
+/* Tema nasional referensi Liam: marmer hitam-putih, objek emas monumental, sorotan cahaya */
+.hero,.section-dark{background:
+  radial-gradient(680px 460px at 84% 12%,rgba(227,197,101,.38),transparent 60%),
+  radial-gradient(560px 420px at 8% 20%,rgba(220,220,228,.22),transparent 58%),
+  repeating-linear-gradient(115deg,transparent 0 90px,rgba(255,255,255,.035) 90px 92px,transparent 92px 190px),
+  repeating-linear-gradient(24deg,transparent 0 130px,rgba(201,162,39,.05) 130px 132px,transparent 132px 260px),
+  linear-gradient(160deg,#1b1b20,#070708 58%,#000)}
+.section-light{background:
+  radial-gradient(680px 420px at 92% 0%,rgba(201,162,39,.22),transparent 60%),
+  repeating-linear-gradient(118deg,transparent 0 100px,rgba(20,20,20,.045) 100px 102px,transparent 102px 210px),
+  repeating-linear-gradient(28deg,transparent 0 150px,rgba(138,109,31,.06) 150px 152px,transparent 152px 300px),
+  linear-gradient(168deg,#fdfcf8,#e9e7df)}
+.hero-visual{background:radial-gradient(420px 320px at 50% 34%,rgba(227,197,101,.34),transparent 66%),linear-gradient(165deg,rgba(255,255,255,.13),rgba(0,0,0,.28));border:1.5px solid rgba(227,197,101,.75);box-shadow:0 36px 90px rgba(0,0,0,.65),0 0 70px rgba(201,162,39,.22)}
+.hero-mark{filter:drop-shadow(0 22px 34px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(227,197,101,.35))}
+.section-mark{filter:drop-shadow(0 20px 32px rgba(0,0,0,.6)) drop-shadow(0 0 24px rgba(227,197,101,.32))}
+.eyebrow{font-weight:800;letter-spacing:.34em}
+.card{background:linear-gradient(165deg,#ffffff,#efede5);border:1px solid #d8c690;box-shadow:0 26px 54px rgba(70,56,16,.20)}
+.card-dark{background:radial-gradient(340px 220px at 50% 0%,rgba(227,197,101,.24),transparent 66%),linear-gradient(165deg,#24242a,#0b0b0d);border:1px solid rgba(227,197,101,.5)}
+.kategori-strip a{background:radial-gradient(220px 130px at 50% 0%,rgba(227,197,101,.30),transparent 68%),linear-gradient(165deg,#2c2c32,#0e0e10);border-color:rgba(227,197,101,.55);font-family:"Cormorant Garamond",serif;font-size:24px;letter-spacing:.04em}
+.hero-stats div{background:radial-gradient(240px 140px at 50% 0%,rgba(227,197,101,.22),transparent 68%),linear-gradient(165deg,#2b2b31,#101013)}
+.produk{background:linear-gradient(168deg,#ffffff,#efede5);border-color:#d8c690}
