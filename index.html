@@ -16,6 +16,13 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash-ring"><img src="assets/logo/logo-submark-silver-emas.png" alt=""></div>
+  <p class="splash-name"><span>O</span><span>L</span><span>F</span><span>o</span><span>r</span><span>g</span><span>e</span><span>&nbsp;</span><span>S</span><span>t</span><span>u</span><span>d</span><span>i</span><span>o</span></p>
+  <div class="splash-bar"><i></i></div>
+</div>
+<div class="orb orb-gold" aria-hidden="true"></div>
+<div class="orb orb-silver" aria-hidden="true"></div>
 
 <header class="site-header">
   <a class="brand" href="#atas" aria-label="OLForge Studio, kembali ke atas">
@@ -43,6 +50,7 @@
 
   <!-- HERO : HITAM -->
   <section class="hero section-dark">
+    <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
     <div class="hero-grid">
       <div class="hero-copy">
         <p class="eyebrow">OLForge Studio</p>
@@ -60,13 +68,7 @@
         <img class="hero-mark" src="assets/logo/logo-submark-silver-emas.png" alt="" aria-hidden="true">
       </div>
     </div>
-    <div class="hero-stats" aria-label="Ringkasan OLForge Studio">
-      <div><strong>5</strong><span>Jenis jasa</span></div>
-      <div><strong>10</strong><span>Contoh konsep</span></div>
-      <div><strong>1</strong><span>Katalog pilihan</span></div>
-      <div><strong>DM</strong><span>Tanya dulu boleh</span></div>
-    </div>
-    <nav class="kategori-strip" aria-label="Kategori portofolio">
+    <nav class="kategori-strip segmented" aria-label="Kategori portofolio">
       <a href="portofolio.html?kategori=excel">Excel</a>
       <a href="portofolio.html?kategori=website">Website</a>
       <a href="portofolio.html?kategori=katalog">Katalog</a>
@@ -130,9 +132,10 @@
         <p>Layanan, area antar-jemput, dan tombol kontak di depan. Tidak berputar-putar.</p>
       </article>
       <article class="card card-dark">
-        <span class="tag">Contoh konsep</span>
-        <h3>Excel stok toko kecil</h3>
-        <p>Barang masuk, barang keluar, sisa stok. Satu file, satu sumber angka.</p>
+        <span class="tag">Produk pertama · Siap dites</span>
+        <h3>Excel Stok Toko Kecil</h3>
+        <p>Barang masuk, keluar, sisa, dan status restock otomatis. Coba demonya langsung.</p>
+        <a class="produk-cta" href="demo-excel-stok.html">Lihat Demo</a>
       </article>
     </div>
   </section>

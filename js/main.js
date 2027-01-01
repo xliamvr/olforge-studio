@@ -57,3 +57,62 @@
     });
   }
 })();
+
+// Splash singkat: sekali per sesi, klik untuk lewati
+(function () {
+  var splash = document.getElementById("splash");
+  if (!splash) return;
+  var seen = false;
+  try { seen = sessionStorage.getItem("olf-splash") === "1"; } catch (e) {}
+  if (seen || window.matchMedia("(prefers-reduced-motion: reduce)").matches) { splash.remove(); return; }
+  try { sessionStorage.setItem("olf-splash", "1"); } catch (e) {}
+  var done = function () { splash.classList.add("done"); setTimeout(function () { splash.remove(); }, 600); };
+  splash.addEventListener("click", done);
+  setTimeout(done, 1450);
+})();
+
+// Hero liquid-metal: aliran cahaya perak-emas di canvas, tanpa file video
+(function () {
+  var canvas = document.getElementById("hero-canvas");
+  if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var ctx = canvas.getContext("2d");
+  var blobs = [], w = 0, h = 0, raf = null;
+  var colors = ["227,197,101", "199,199,207", "201,162,39", "240,230,200", "138,109,31"];
+  function resize() {
+    var r = canvas.parentElement.getBoundingClientRect();
+    w = canvas.width = Math.max(320, Math.floor(r.width));
+    h = canvas.height = Math.max(320, Math.floor(r.height));
+  }
+  function seed() {
+    blobs = [];
+    for (var i = 0; i < 7; i++) {
+      blobs.push({
+        x: Math.random() * w, y: Math.random() * h,
+        r: 120 + Math.random() * 240,
+        vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .25,
+        c: colors[i % colors.length], a: .10 + Math.random() * .16
+      });
+    }
+  }
+  function draw() {
+    ctx.clearRect(0, 0, w, h);
+    ctx.globalCompositeOperation = "lighter";
+    blobs.forEach(function (b) {
+      b.x += b.vx; b.y += b.vy;
+      if (b.x < -b.r) b.x = w + b.r; if (b.x > w + b.r) b.x = -b.r;
+      if (b.y < -b.r) b.y = h + b.r; if (b.y > h + b.r) b.y = -b.r;
+      var g = ctx.createRadialGradient(b.x, b.y, 0, b.x, b.y, b.r);
+      g.addColorStop(0, "rgba(" + b.c + "," + b.a + ")");
+      g.addColorStop(1, "rgba(" + b.c + ",0)");
+      ctx.fillStyle = g;
+      ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2); ctx.fill();
+    });
+    raf = requestAnimationFrame(draw);
+  }
+  resize(); seed(); draw();
+  window.addEventListener("resize", function () { resize(); seed(); });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) { cancelAnimationFrame(raf); raf = null; }
+    else if (!raf) draw();
+  });
+})();
