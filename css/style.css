@@ -345,3 +345,30 @@ body{background:#050505}
 .section-light::after{opacity:.12;mix-blend-mode:multiply}
 .hero>* ,.section>*{position:relative;z-index:1}
 .site-footer{position:relative;overflow:hidden}
+
+/* Demo Excel Stok */
+.demo-form{display:grid;gap:14px;margin-bottom:18px}
+@media(min-width:900px){.demo-form{grid-template-columns:2fr 1fr 1fr auto auto;align-items:end}}
+.demo-form label{display:flex;flex-direction:column;gap:8px;font-weight:700;font-size:15px}
+.demo-form select,.demo-form input{font:inherit;font-size:17px;padding:14px 16px;border:1px solid #d8c690;border-radius:12px;background:#fff;min-height:52px;width:100%}
+.demo-reset{color:#141414;border-color:#b8a86a}
+.demo-pesan{font-size:17px;font-weight:600;border-left:4px solid #c9a227;padding-left:16px;margin-bottom:28px}
+.demo-ringkas{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#d8c690;border:1px solid #d8c690;border-radius:18px;overflow:hidden;margin-bottom:28px}
+@media(min-width:900px){.demo-ringkas{grid-template-columns:repeat(4,1fr)}}
+.demo-ringkas div{background:linear-gradient(165deg,#fff,#efede5);padding:20px;text-align:center}
+.demo-ringkas strong{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;line-height:1.1;color:#8a6d1f;font-variant-numeric:lining-nums}
+.demo-ringkas span{font-size:14px;color:var(--muted-light)}
+.demo-tabel-wrap{overflow-x:auto;border:1px solid #d8c690;border-radius:18px;background:#fff;margin-bottom:36px}
+.demo-tabel{width:100%;border-collapse:collapse;min-width:640px;font-size:16px}
+.demo-tabel th{background:#0a0a0a;color:#e3c565;font-family:"Cormorant Garamond",serif;font-size:19px;text-align:left;padding:14px 16px}
+.demo-tabel td{padding:13px 16px;border-top:1px solid #e8e4d8}
+.status-badge{display:inline-block;font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px}
+.status-aman{background:#d9ead3;color:#274e13}
+.status-perlu-restock{background:#fce5cd;color:#7a4a00}
+.status-habis{background:#f4cccc;color:#7a1f1f}
+.demo-isi h3{font-family:"Cormorant Garamond",serif;font-size:32px;margin-bottom:14px}
+.demo-isi ul{margin:0 0 20px 22px;font-size:17px;color:var(--muted-light)}
+.demo-isi li{margin-bottom:8px}
+.demo-isi p{margin-bottom:24px;font-size:17px}
+.demo-kembali{color:#141414;border-color:#b8a86a;margin-left:10px}
+@media(max-width:640px){.demo-kembali{margin-left:0;margin-top:12px}}

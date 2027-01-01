@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Demo Excel Stok Toko Kecil — OLForge Studio</title>
+<meta name="description" content="Demo interaktif Excel Stok Toko Kecil OLForge Studio. Coba tambah barang masuk dan keluar, sisa dan status restock berubah otomatis.">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="assets/logo/logo-submark-silver-emas.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="OLForge Studio, kembali ke beranda">
+    <img class="brand-mark" src="assets/logo/logo-submark-silver-emas.png" alt="Submark OLForge">
+    <span class="brand-text">OLForge <em>Studio</em></span>
+  </a>
+  <nav class="site-nav" aria-label="Navigasi utama">
+    <a href="index.html#jasa">Jasa</a>
+    <a href="portofolio.html">Portofolio</a>
+    <a href="index.html#cara-kerja">Cara Kerja</a>
+    <a class="nav-cta" href="https://www.instagram.com/olforge.studio" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Buka menu"><span></span><span></span><span></span></button>
+</header>
+<nav id="menu-mobile" class="menu-mobile" aria-label="Menu ponsel" hidden>
+  <a href="index.html#jasa">Jasa</a>
+  <a href="portofolio.html">Portofolio</a>
+  <a href="index.html#cara-kerja">Cara Kerja</a>
+  <a href="https://www.instagram.com/olforge.studio" target="_blank" rel="noopener">Instagram @olforge.studio</a>
+</nav>
+
+<main>
+  <section class="section section-dark katalog-hero">
+    <img class="section-mark" src="assets/logo/logo-submark-silver-emas.png" alt="" aria-hidden="true">
+    <p class="eyebrow">Produk Pertama · Demo</p>
+    <h1>Excel Stok<br><span class="gold-serif">Toko Kecil.</span></h1>
+    <p class="section-lead lead-dark katalog-lead">Ini demo interaktifnya. Coba catat barang masuk atau keluar di bawah — sisa stok, status restock, dan nilai stok berubah otomatis, persis seperti file Excel aslinya. Data di demo ini contoh dan tidak tersimpan.</p>
+  </section>
+
+  <section class="section section-light">
+    <p class="eyebrow eyebrow-dark">Coba Sendiri</p>
+    <h2>Catat, lalu lihat<br><span class="gold-serif">sisanya berubah.</span></h2>
+
+    <div class="demo-form">
+      <label>Barang
+        <select id="demo-barang"></select>
+      </label>
+      <label>Jenis
+        <select id="demo-jenis">
+          <option value="masuk">Barang masuk</option>
+          <option value="keluar">Barang keluar</option>
+        </select>
+      </label>
+      <label>Jumlah
+        <input id="demo-jumlah" type="number" min="1" value="5" inputmode="numeric">
+      </label>
+      <button type="button" class="btn btn-gold" id="demo-catat">Catat</button>
+      <button type="button" class="btn btn-ghost demo-reset" id="demo-reset">Ulangi Demo</button>
+    </div>
+    <p class="demo-pesan" id="demo-pesan" aria-live="polite">Data contoh awal: 8 barang, sisa 190 unit, nilai stok Rp1.477.400, 1 barang perlu restock.</p>
+
+    <div class="demo-ringkas" aria-label="Ringkasan demo">
+      <div><strong id="ringkas-jenis">8</strong><span>Jenis barang</span></div>
+      <div><strong id="ringkas-unit">190</strong><span>Total unit sisa</span></div>
+      <div><strong id="ringkas-nilai">Rp1.477.400</strong><span>Nilai stok</span></div>
+      <div><strong id="ringkas-restock">1</strong><span>Perlu restock</span></div>
+    </div>
+
+    <div class="demo-tabel-wrap">
+      <table class="demo-tabel">
+        <thead><tr><th>Kode</th><th>Nama Barang</th><th>Awal</th><th>Masuk</th><th>Keluar</th><th>Sisa</th><th>Status</th></tr></thead>
+        <tbody id="demo-body"></tbody>
+      </table>
+    </div>
+
+    <div class="demo-isi">
+      <h3>Isi file aslinya</h3>
+      <ul>
+        <li><strong>Panduan</strong> — langkah pakai singkat di dalam file</li>
+        <li><strong>Stok</strong> — daftar sampai 100 barang, sisa dan status otomatis</li>
+        <li><strong>Masuk</strong> — catatan kulakan, kode barang tinggal pilih</li>
+        <li><strong>Keluar</strong> — catatan penjualan dan pemakaian</li>
+        <li><strong>Ringkasan</strong> — total unit, nilai stok, peringatan restock</li>
+      </ul>
+      <p>Harga produk ini belum dibuka. Tanya dulu boleh, tidak ada kewajiban lanjut.</p>
+      <a class="btn btn-gold" href="https://www.instagram.com/olforge.studio" target="_blank" rel="noopener">Tanya di Instagram</a>
+      <a class="btn btn-ghost demo-kembali" href="portofolio.html?kategori=excel">Kembali ke Katalog</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <img class="footer-logo" src="assets/logo/logo-utama-silver-emas.png" alt="OLForge Studio">
+  <p>Excel · Katalog · Website · Template · Sosmed</p>
+  <p><a href="https://www.instagram.com/olforge.studio" target="_blank" rel="noopener">Instagram @olforge.studio</a></p>
+  <p class="footer-small">© <span id="tahun">2027</span> OLForge Studio. Demo dengan data contoh, tidak tersimpan.</p>
+</footer>
+<script src="js/main.js"></script>
+<script src="js/demo-excel-stok.js"></script>
+</body>
+</html>
